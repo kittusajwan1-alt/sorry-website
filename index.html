@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Sorry 🥺</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:sans-serif;
+background:linear-gradient(135deg,#ff758c,#ff7eb3);
+}
+
+.box{
+background:white;
+padding:40px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+width:320px;
+}
+
+.gif{
+width:200px;
+margin:15px 0;
+border-radius:10px;
+}
+
+button{
+padding:10px 20px;
+margin:10px;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+background:#ff4d6d;
+color:white;
+}
+
+button:hover{
+background:#e6004c;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>I'm Sorry 🥺</h1>
+<p>Itne jaldi nahi… mat bolo 😅</p>
+
+<img id="gif"
+src="https://media.giphy.com/media/3o6wrvdHFbwBrUFenu/giphy.gif"
+class="gif">
+
+<p>Mujhse galti ho gayi... please mujhe maaf kar do 💔</p>
+
+<div>
+<button onclick="yes()">YES ❤️</button>
+<button onclick="no()">NO 😢</button>
+</div>
+
+<h2 id="msg"></h2>
+
+</div>
+
+<script>
+
+function yes(){
+document.getElementById("gif").src =
+"https://i.pinimg.com/originals/66/74/29/66742918286266fe89b6d42739e60f26.gif";
+
+document.getElementById("msg").innerHTML =
+"Thank you ❤️ sorry yrr, maine tumhe hurt kar diya. Please maaf kar do.";
+}
+
+function no(){
+document.getElementById("gif").src =
+"https://media.giphy.com/media/OPU6wzx8JrHna/giphy.gif";
+
+document.getElementById("msg").innerHTML =
+"Please maan ja na 🙏 Main sach me ab aisa nahi karunga.";
+}
+
+</script>
+
+</body>
+</html>
